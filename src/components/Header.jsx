@@ -1,9 +1,10 @@
-import React from "react"; 
+import React from "react";
+import NoteIcon from '@material-ui/icons/Note'; 
 
 function Header() {
     return (
         <header class="App">
-            <h1>Manage your notes</h1>
+            <h1>Manage your notes <NoteIcon /> </h1>
         </header>
     ); 
 }
