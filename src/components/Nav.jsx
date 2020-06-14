@@ -5,6 +5,7 @@ function Nav() {
         <article class="nav-start">
             <a class="logo nav-link" href="index.html">Eventify</a>
             <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#about">Events</a>
             <a class="nav-link" href="#about">About</a>
         </article>
         <article class="nav-user">
