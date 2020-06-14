@@ -4,7 +4,7 @@ Eventify is my ongoing summer project to learn React.js and Node.js. The concept
 
 # The stack
 
-Frontend - HTML, CSS, Javascript
+Frontend - HTML, CSS, Javascript <br>
 Backend - Node.js & MySQL. 
 
 ## Run it yourself
