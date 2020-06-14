@@ -19,13 +19,27 @@ h1, h2, p {
   color: #36334a;  
 }
 
-nav {
-  display: flex;
-  justify-content: space-between;
+button {
+  border: 0;
+  text-decoration: none;
+  padding: 10px 30px; 
+  border-radius: 8px;
+  background: linear-gradient(45deg, #FE6B8B 30%, #FF8E53 90%);
+  box-shadow: 0 3px 5px 2px rgba(255, 105, 135, .3);
+  color: white; 
+  font-size: 21px;
+  display: flex; 
   align-items: center;
-  padding: 5px 50px;  
-  position: sticky; 
-  
+  transition: 0.19s ease 0s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+nav {
+  background-color: #36334a; 
 }
 
 .nav-link {
@@ -40,37 +54,103 @@ nav {
   color: #FF8E53; 
 }
 
+.hb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+}
+
 .logo {
   font-size: 2rem;
-}
-
-.logo:hover {
-  text-decoration: none;
-}
-
-header {
-  display: flex; 
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-around; 
-
-}
-
-button {
-  border: 0;
-  text-decoration: none;
-  padding: 10px 30px; 
-  border-radius: 8px;
-  background: linear-gradient(45deg, #FE6B8B 30%, #FF8E53 90%);
-  box-shadow: 0 3px 5px 2px rgba(255, 105, 135, .3);
   color: white; 
-  font-size: 16px;
-  display: flex; 
-  align-items: center;
-  transition: 0.19s ease 0s;
 }
 
-button:hover {
-  transform: scale(1.1);
-  cursor: pointer;
+.nav-start, .nav-user {
+  display: none; 
 }
+
+.overlay {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: rgb(0,0,0);
+  background-color: rgba(0,0,0, 0.9);
+  overflow-x: hidden;
+  transition: 0.5s;
+}
+
+.overlay-content {
+  position: relative;
+  top: 25%;
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.overlay a {
+  padding: 8px;
+  text-decoration: none;
+  font-size: 36px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.overlay a:hover, .overlay a:focus {
+  color: #f1f1f1;
+}
+
+.overlay .closebtn {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 60px;
+}
+
+.hb-logo {
+  font-size: 50px; 
+  color: white; 
+}
+
+.hb-logo:hover {
+  cursor: pointer; 
+}
+
+/* bigger than mobile screen */ 
+@media screen and (min-width: 768px) {
+
+  .hb {
+    display: none; 
+  }
+
+  .nav-start, .nav-user {
+    display: block; 
+  }
+
+  nav {
+    background-color: unset;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 50px;  
+    position: sticky; 
+  }
+
+  button {
+    font-size: 16px; 
+  }
+
+  .logo {
+    font-size: 2rem;
+    color: #36334a; 
+  }
+
+  .logo:hover {
+    text-decoration: none;
+  }
+}
+
