@@ -9,8 +9,10 @@ Backend - Node.js & MySQL.
 
 ## Todo
 
-- [x] Front-end 
-- [ ] Back-end 
+- [x] Home-page
+- [ ] Sign-up
+- [ ] Log-in
+- [ ] Handling logged-in user
 - [ ] Database
 
 ## Run it yourself
