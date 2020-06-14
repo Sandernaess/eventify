@@ -1,6 +1,6 @@
 ## Project to learn React.js and Node.js 
 
-## Available Scripts
+## Run it yourself
 
 In the project directory, you can run:
 
