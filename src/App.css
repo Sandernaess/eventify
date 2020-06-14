@@ -67,4 +67,10 @@ button {
   font-size: 16px;
   display: flex; 
   align-items: center;
+  transition: 0.19s ease 0s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  cursor: pointer;
 }

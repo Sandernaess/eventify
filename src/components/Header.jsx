@@ -9,10 +9,7 @@ function Header() {
             <article class="header-info">
                 <h1>Finding Events made simple</h1>
                 <p id="header-text">Find local events happening in your area. With eventify you can create your own account, find events and much more. </p>
-                <p></p>
-                <Zoom in={true}>
-                    <button class="header-btn">Get started</button>
-                </Zoom>
+                <button class="header-btn">Get started</button>
             </article>
             
             <article class="header-illustration">

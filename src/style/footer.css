@@ -1,0 +1,46 @@
+footer {
+    background-color: #36334a;
+    color: white; 
+    height: auto; 
+    padding-bottom: 20px; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+
+footer > .nav-start > .logo {
+    color: white; 
+}
+
+footer > .nav-start > .nav-link {
+    color: white; 
+}
+
+footer > .nav-start > .nav-link:hover {
+    color: #FF8E53;
+}
+
+.nav-end > img {
+    padding: 0px 10px; 
+}
+
+.footer-link {
+    color: #FF8E53;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+.footer-credits {
+    width: 100%; 
+}
+
+.footer-credits > p {
+    color: white; 
+    margin-bottom: 0px; 
+    text-align: center;
+}

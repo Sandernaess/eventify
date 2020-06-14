@@ -16,7 +16,7 @@ function Preview() {
     }
 
     return (
-        <section class="preview-events">
+        <section id="events" class="preview-events">
             <h2 class="event-header">Current popular events</h2>
             <Card
                 img={exampleImg}
@@ -30,7 +30,7 @@ function Preview() {
             <Card
                 img={exampleImg2}
                 title="Book meet up"
-                desc="Bring your favorite book and a good taste in coffe."
+                desc="Bring your favorite book and a good taste in coffee."
                 time="19.06.2020"
                 location="London, England"
                 participants="10"

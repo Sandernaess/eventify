@@ -10,7 +10,7 @@ function Main() {
         <main>
             <section class="about">
                 <h2>Why choose Eventify?</h2>
-                <p>With Eventify you can create your own events and see other events in your area for free.</p>
+                <p>With Eventify you can create your own events and see other events in your area for free. Take part in events in a new way.</p>
             </section>
 
             <section class="Features">
