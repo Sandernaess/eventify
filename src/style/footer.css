@@ -6,6 +6,7 @@ footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
+    align-items: center;
     padding: 10px 30px;
 }
 
@@ -20,6 +21,12 @@ footer > .nav-start > .nav-link {
 
 footer > .nav-start > .nav-link:hover {
     color: #FF8E53;
+}
+
+.nav-end {
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
 
 .nav-end > img {
@@ -43,4 +50,15 @@ footer > .nav-start > .nav-link:hover {
     color: white; 
     margin-bottom: 0px; 
     text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    .nav-end {
+        display: block; 
+        width: unset;
+    }
+
+    footer {
+        justify-content: space-between;
+    }
 }
