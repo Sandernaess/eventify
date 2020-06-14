@@ -1,4 +1,11 @@
-## Project to learn React.js and Node.js 
+## Eventify - Project to learn React.js and Node.js 
+
+Eventify is my ongoing summer project to learn React.js and Node.js. The concept is that users can register their own user and create events. Other users can see these events and show their interest. 
+
+# The stack
+
+Frontend - HTML, CSS, Javascript
+Backend - Node.js & MySQL. 
 
 ## Run it yourself
 
