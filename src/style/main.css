@@ -101,6 +101,7 @@ main {
     .event-header {
         width: 100%; 
         margin: unset; 
+        font-size: 2rem; 
     }
 
 }
