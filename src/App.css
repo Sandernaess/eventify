@@ -39,7 +39,10 @@ button:hover {
 }
 
 nav {
-  background-color: #36334a; 
+  background-color: #36334a;
+  position: fixed;
+  width: 100%;
+  z-index: 999;
 }
 
 .nav-link {
@@ -137,7 +140,8 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 5px 50px;  
-    position: sticky; 
+    position: unset;
+    width: unset; 
   }
 
   button {

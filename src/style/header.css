@@ -2,6 +2,7 @@
 .App {
     display: flex;
     flex-direction: column;
+    padding-top: 80px; 
 }
 
 .header-info {
@@ -40,6 +41,7 @@ button {
 @media screen and (min-width: 768px) {
     .App {
         flex-direction: unset; 
+        padding-top: unset; 
     }
 
     .header-info {
