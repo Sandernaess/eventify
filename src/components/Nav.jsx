@@ -28,10 +28,11 @@ function Nav() {
             <div id="myNav" class="overlay">
                 <a href="javascript:void(0)" class="closebtn" onClick={closeNav}>&times;</a>
                 <div class="overlay-content">
-                    <a href="#">About</a>
-                    <a href="#">Services</a>
-                    <a href="#">Clients</a>
-                    <a href="#">Contact</a>
+                    <a href="#">Home</a>
+                    <a href="#">Events</a>
+                    <a href="#">About us</a>
+                    <a href="#">Sign Up</a>
+                    <a href="#">Log in</a>
                 </div>
             </div>
         </article>
