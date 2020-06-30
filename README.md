@@ -11,6 +11,7 @@ Eventify is my ongoing summer project to learn React.js. The concept is that use
 ## The stack
 
 Frontend - HTML, CSS, React.js <br>
+Backend - Todo
 ## Todo
 
 - [x] Header
