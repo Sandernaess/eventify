@@ -4,7 +4,7 @@
 
 # About the project ☀️
 
-Eventify is my ongoing summer project to learn React.js. The concept is that users can register their own user and create events. Other users can see these events and show their interest. 
+Eventify is a landing page built to learn React.js. The concept is that users can register their own user and create events. Other users can see these events and show their interest. This will be added later.
 
 ![Design preview ](./design-card.JPG)
 
